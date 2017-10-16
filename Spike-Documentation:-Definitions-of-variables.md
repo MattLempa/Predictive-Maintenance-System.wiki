@@ -33,4 +33,4 @@
 
 17	Gas Turbine Compressor decay state coefficient – The coefficient for the expoential decay of performance experienced by the Gas Turbine Compressor over time
 
-18	Gas Turbine Turbine decay state coefficient – The coefficient for the exponential decayof performanceexperienced by the Gas Turbine
+18	Gas Turbine Turbine decay state coefficient – The coefficient for the exponential decay of performance experienced by the Gas Turbine
